@@ -56,7 +56,7 @@ sudo python specula.py
 Since this is the first time you are starting Specula it will ask you for a variety of options, which will then be stored and used for future runs. The settings will be stored in a file called _specConfig.ini_. If you ever want to reset your settings and start over this file can be removed. 
 
 A video walkthrough of the installation (without SSL) can be seen here:
-EMBED YOUTUBE VIDEO HERE
+[https://www.youtube.com/watch?v=6gL4tyQwgb4&list=PLk-dPXV5k8SE_g2507i2Qsu-dj3nRnTgA&index=1](https://www.youtube.com/watch?v=6gL4tyQwgb4&list=PLk-dPXV5k8SE_g2507i2Qsu-dj3nRnTgA&index=1)
 
 ### Specula Setup Options
 
