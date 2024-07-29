@@ -9,6 +9,9 @@ Specula is a framework that allows for interactive operations of an implant that
 
 This is not a completely new concept, other public tools have existed before that take advantage of the vbscript capability within outlook to perform attacks.  We however feel this is the first framework that presents natural and easily extensible flows to use outlook as a true feature complete implant.
 
+A playlist of tutorial videos can be found here: 
+[https://www.youtube.com/playlist?list=PLk-dPXV5k8SE_g2507i2Qsu-dj3nRnTgA](https://www.youtube.com/playlist?list=PLk-dPXV5k8SE_g2507i2Qsu-dj3nRnTgA)
+
 ## Pre-reqs
 ```bash
 python3
