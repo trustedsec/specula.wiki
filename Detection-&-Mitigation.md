@@ -5,7 +5,7 @@ HKCU\Software\Microsoft\Office\[*VERSION]\Outlook\Today
 HKCU\Software\Microsoft\Office\[*VERSION]\Outlook\Webiview\[**FOLDER]
 * 14.0, 15.0, 16.0
 ** Inbox, Calendar, Contacts, Deleted Items, Drafts, Journal, Junk E-mail, Notes, Outbox, RSS, Sent Mail, Tasks
-
+```
 
 ## Mitigations
 1. Switch to new Outlook. This will turn the Outlook desktop client into a more modern version that lacks the legacy features.
