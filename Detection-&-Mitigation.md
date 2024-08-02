@@ -2,7 +2,7 @@
 Detections should trigger when the value URL is added under the following registry keys:
 ```
 HKCU\Software\Microsoft\Office\[*VERSION]\Outlook\Today
-HKCU\Software\Microsoft\Office\[*VERSION]\Outlook\Webiview\[**FOLDER]
+HKCU\Software\Microsoft\Office\[*VERSION]\Outlook\Webview\[**FOLDER]
 * 14.0, 15.0, 16.0
 ** Inbox, Calendar, Contacts, Deleted Items, Drafts, Journal, Junk E-mail, Notes, Outbox, RSS, Sent Mail, Tasks
 ```
