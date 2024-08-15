@@ -12,6 +12,8 @@ This is not a completely new concept, other public tools have existed before tha
 A playlist of tutorial videos can be found here: 
 [https://www.youtube.com/playlist?list=PLk-dPXV5k8SE_g2507i2Qsu-dj3nRnTgA](https://www.youtube.com/playlist?list=PLk-dPXV5k8SE_g2507i2Qsu-dj3nRnTgA)
 
+The developers can also be found on the TrustedSec discord in the Specula channel: [https://discord.com/invite/trustedsec](https://discord.com/invite/trustedsec)
+
 ## Pre-reqs
 ```bash
 python3
