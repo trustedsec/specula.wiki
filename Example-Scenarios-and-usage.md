@@ -216,3 +216,23 @@ SpeculaC2>log
 07/24/2024-09:05:14 - *** [AGENTCOM] (192.168.86.240) (DESKTOP-1HCD7MS): Removed executed task from queue
 ```
 The reason for this is to update the actual computer name and basic information into the database.
+
+## Using API functionality
+In order to use the functions from the custom com object dll file you will first need to install the api. Prior to running the `usemodule api/install_api` you will need to run `usemodule enumerate/host/list_officearch` to find the correct architecture of the office application. The `usemodule api/install_api` will upload the dll, register it by writing the necessary registry values and verify it works afterwards. 
+
+To see if the api is installed or not you can either run `agents` from the main menu or if you are interacting you can run the `info` command.
+Once the API is installed and verified you can use all the modules defined under `api/*`.
+
+Example flow using the api/run_shell api call to start notepad:
+```
+usemodule enumerate/host/list_officearch
+run
+
+usemodule api/install_api
+set file <PATH WHERE YOU WANT TO PLACE THE UPLOADED DLL>
+run
+
+usemodule api/run_shell
+set cmd notepad.exe
+run
+```
